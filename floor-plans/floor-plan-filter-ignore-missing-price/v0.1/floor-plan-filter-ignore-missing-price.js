@@ -1,5 +1,4 @@
-<script>
-  window.FinsweetAttributes ||= [];
+window.FinsweetAttributes ||= [];
 
   window.FinsweetAttributes.push([
     'list',
